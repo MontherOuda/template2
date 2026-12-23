@@ -1,101 +1,343 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HBS</title>
-    <!-- css main file -->
-    <link rel="stylesheet" href="css/style.css">
-    <!-- font awsame -->
-    <link rel="stylesheet" href="css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فندق HBS | إقامة هادئة وضيافة عصرية</title>
+  <meta name="description" content="فندق HBS يقدم أجنحة فندقية عصرية وخدمات ضيافة متكاملة في قلب المدينة.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff9101'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='13' fill='%23000'%3EHBS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav>
-        <h1>HBS</h1>
-       <div class="link">
-        <ul>
-            <li class="now"><a href="index.html" target="_blank">Home</a></li>
-            <li><a href="about.html"  target="_blank">About</a></li>
-            <li><a href="contact.html" target="_blank">Contact</a></li>
-        </ul>
+  <a href="#main-content" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
 
-       </div>
-        
+  <!-- Floating Glass Header -->
+  <header class="site-header">
+    <nav class="floating-nav" aria-label="التنقل الرئيسي">
+      <a href="index.html" class="nav-brand title-3" aria-label="الصفحة الرئيسية لفندق HBS">
+        <span class="nav-brand-mark" aria-hidden="true">HBS</span>
+        <span>فندق HBS</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link title-4" aria-current="page">الرئيسية</a></li>
+        <li><a href="about.html" class="nav-link title-4">عن الفندق</a></li>
+        <li><a href="contact.html" class="nav-link title-4">تواصل معنا</a></li>
+      </ul>
+
+      <a href="contact.html" class="btn btn-primary button-sm nav-cta">احجز إقامتك</a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-panel"
+        aria-label="فتح قائمة التنقل">
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span class="menu-line menu-line-top"></span>
+          <span class="menu-line menu-line-mid"></span>
+          <span class="menu-line menu-line-bot"></span>
+        </span>
+      </button>
     </nav>
+  </header>
 
-    <div class="home">
-        
-        <div class="info">
-            <h1>
-             <span> Enjoy</span> Your Stay
-              </h1>
-              <p> Welcome to our hotel and have a pleasant stay</p>
-              
-              <button ><a href="about.html"> About Our Hotel </a>  </button>
+  <!-- Full-Height Mobile Navigation Panel -->
+  <div id="mobile-panel" class="mobile-panel" aria-hidden="true">
+    <ul class="mobile-panel-list">
+      <li class="mobile-panel-item">
+        <a href="index.html" class="mobile-panel-link title-1" aria-current="page">
+          <span>الرئيسية</span>
+          <svg class="btn-icon" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+            <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </li>
+      <li class="mobile-panel-item">
+        <a href="about.html" class="mobile-panel-link title-1">
+          <span>عن الفندق</span>
+          <svg class="btn-icon" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+            <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </li>
+      <li class="mobile-panel-item">
+        <a href="contact.html" class="mobile-panel-link title-1">
+          <span>تواصل معنا</span>
+          <svg class="btn-icon" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+            <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </li>
+      <li class="mobile-panel-item">
+        <a href="contact.html" class="btn btn-primary button-md" style="width: 100%;">
+          <span>احجز إقامتك الآن</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img src="img/ll0o3bieakyihutuj0me.jpg" alt="واجهة وجناح فندق HBS بإضاءة دافئة">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow caption-3">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>ضيافة هادئة في قلب المدينة</span>
+          </span>
+
+          <h1 id="hero-heading" class="hero-title heading-1">
+            إقامة هادئة بتفاصيل<br>مصممة لراحتك
+          </h1>
+
+          <p class="hero-subtitle body-2">
+            استمتع بأجنحة فندقية عصرية وخدمة ضيافة متكاملة تمنحك التوازن بين الخصوصية والراحة طوال رحلتك.
+          </p>
+
+          <div class="hero-actions">
+            <a href="about.html" class="btn btn-primary button-md">
+              <span>اكتشف تجربة الفندق</span>
+              <svg class="btn-icon btn-icon-arrow" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+                <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="contact.html" class="btn btn-ghost button-md">احجز غرفتك</a>
+          </div>
+
+          <div class="hero-proof caption-1">
+            <svg width="16" height="16" viewBox="0 0 256 256" fill="var(--accent)" aria-hidden="true">
+              <path
+                d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 01-23.84 17.34l-51.11-31-51 31a16 16 0 01-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 019.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0129.44 0L166 81.17l59.44 5.15a16 16 0 019.11 28.06z" />
+            </svg>
+            <span>تقييم 4.8 من 5 بناءً على تجارب الضيوف</span>
+          </div>
         </div>
-        
 
+        <!-- Featured Suite Preview Card -->
+        <aside class="hero-showcase" aria-label="معاينة الجناح المميز">
+          <div class="hero-showcase-media">
+            <img src="img/hotel-presidente-4s.jpg" alt="الجناح التنفيذي في فندق HBS بإطلالة بانورامية">
+          </div>
+          <div class="hero-showcase-meta">
+            <div>
+              <h2 class="hero-showcase-title title-2">الجناح التنفيذي</h2>
+              <p class="hero-showcase-sub caption-1">إطلالة بانورامية مع إفطار مجاني</p>
+            </div>
+            <span class="hero-showcase-price caption-3">48 جناحاً</span>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Quick Hotel Info Dock -->
+      <div class="container hero-dock">
+        <div class="hero-dock-bar">
+          <div class="dock-item">
+            <div class="dock-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="none">
+                <circle cx="128" cy="128" r="96" stroke="currentColor" stroke-width="18" />
+                <path d="M128 72v56l48 28" stroke="currentColor" stroke-width="18" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <span class="dock-label caption-5">الاستقبال</span>
+              <span class="dock-value body-4">متاح 24 ساعة يومياً</span>
+            </div>
+          </div>
+
+          <div class="dock-item">
+            <div class="dock-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="none">
+                <path
+                  d="M128 64a32 32 0 1032 32 32 32 0 00-32-32zm0 168s80-56 80-128a80 80 0 00-160 0c0 72 80 128 80 128z"
+                  stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <span class="dock-label caption-5">الموقع</span>
+              <span class="dock-value body-4">الحي التجاري المركزي</span>
+            </div>
+          </div>
+
+          <div class="dock-item">
+            <div class="dock-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="none">
+                <path d="M32 184V72a16 16 0 0116-16h160a16 16 0 0116 16v112M16 184h224" stroke="currentColor"
+                  stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <span class="dock-label caption-5">الاتصال والعمل</span>
+              <span class="dock-value body-4">إنترنت ألياف ضوئية مجاني</span>
+            </div>
+          </div>
+
+          <div class="dock-item">
+            <div class="dock-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="none">
+                <path
+                  d="M84 32v84m28-84v84M56 32v84a28 28 0 0028 28h0a28 28 0 0028-28M84 144v80M200 32v192m0-88h-32V80a48 48 0 0132-48z"
+                  stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <span class="dock-label caption-5">الضيافة الصباحية</span>
+              <span class="dock-value body-4">إفطار يومي مشمول</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="section section-surface" aria-labelledby="story-heading">
+      <div class="container split-grid">
+        <div class="media-frame">
+          <img src="img/Warmth-Hotel----26.jpg" alt="الردهة الداخلية لفندق HBS" loading="lazy">
+          <span class="media-caption-chip caption-3">الردهة الرئيسية · تصميم معاصر</span>
+        </div>
+
+        <div class="story-copy">
+          <span class="caption-3 accent-text">قصتنا</span>
+          <h2 id="story-heading" class="heading-3">
+            <span class="accent-text">تاريخ الفندق</span> وفلسفة الضيافة
+          </h2>
+          <p class="body-3">
+            بدأ فندق HBS برؤية تجمع بين التصميم المعماري الهادئ والخدمة الشخصية الدقيقة لكل ضيف، لنصنع مساحة تشعرك
+            بالانتماء منذ لحظة وصولك.
+          </p>
+          <p class="body-3">
+            من الغرف المجهزة بعناية إلى المرافق اليومية المتكاملة، نهتم بأدق التفاصيل لتكون إقامتك خالية من التعقيد
+            ومليئة بالراحة.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong class="heading-4">12 عاماً</strong>
+              <span class="caption-1">من الخبرة في الضيافة الفاخرة</span>
+            </div>
+            <div class="stat-box">
+              <strong class="heading-4">96%</strong>
+              <span class="caption-1">نسبة رضا الضيوف وتكرار الزيارة</span>
+            </div>
+          </div>
+
+          <a href="about.html" class="btn btn-ghost button-md">
+            <span>اقرأ المزيد عن الفندق</span>
+            <svg class="btn-icon btn-icon-arrow" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+              <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Highlights -->
+    <section class="section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="caption-3 accent-text">مزايا الإقامة</span>
+            <h2 id="features-heading" class="heading-3">كل ما تحتاجه في مكان واحد</h2>
+            <p class="body-3">خدمات مدروسة بعناية لتناسب مسافر الأعمال والعائلات دون أي رسوم خفية.</p>
+          </div>
+          <a href="contact.html" class="btn btn-ghost button-sm">استفسر عن الباقات</a>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 256 256" fill="none">
+                  <path
+                    d="M128 64a32 32 0 1032 32 32 32 0 00-32-32zm0 168s80-56 80-128a80 80 0 00-160 0c0 72 80 128 80 128z"
+                    stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="card-index caption-3">01</span>
+            </div>
+            <h3 class="heading-6">موقع مركزي قريب</h3>
+            <p class="body-6">وصول مباشر إلى أبرز المعالم ومناطق الأعمال والمطاعم خلال دقائق معدودة سيراً أو بالسيارة.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 256 256" fill="none">
+                  <path
+                    d="M84 32v84m28-84v84M56 32v84a28 28 0 0028 28h0a28 28 0 0028-28M84 144v80M200 32v192m0-88h-32V80a48 48 0 0132-48z"
+                    stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="card-index caption-3">02</span>
+            </div>
+            <h3 class="heading-6">وجبات إفطار طازجة</h3>
+            <p class="body-6">بوفيه صباحي يومي يجمع بين الأطباق المحلية والمأكولات العالمية المعدة طازجة كل صباح.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 256 256" fill="none">
+                  <path d="M56 56v144M200 56v144M24 96v64M232 96v64M56 128h144" stroke="currentColor" stroke-width="18"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="card-index caption-3">03</span>
+            </div>
+            <h3 class="heading-6">نادي لياقة متكامل</h3>
+            <p class="body-6">قاعة رياضية مجهزة بأحدث الأجهزة متاحة لضيوف الفندق على مدار اليوم مع إضاءة طبيعية مريحة.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-brand title-3" style="padding-inline-start: 0;">
+            <span class="nav-brand-mark" aria-hidden="true">HBS</span>
+            <span>فندق HBS</span>
+          </a>
+          <p class="body-6">تجربة إقامة هادئة تجمع بين الراحة العصرية والضيافة الشخصية في قلب المدينة.</p>
+        </div>
+
+        <nav class="footer-links caption-1" aria-label="روابط التذييل">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">عن الفندق</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="tel:0568826030" dir="ltr">0568826030</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom caption-5">
+        <span>فندق HBS &copy; جميع الحقوق محفوظة</span>
+        <a href="#main-content">العودة إلى الأعلى</a>
+      </div>
     </div>
-    <div class="content">
-        <div  class="img">
-            <img  src="img/Warmth-Hotel----26.jpg" alt="">
+  </footer>
 
-        </div>
-        <div class="history">
-            <h1>
-          <span>the history </span>  of our hotel
-            </h1>
-            <article>
-                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.  Ex quam ipsam blanditiis esse vel,
-                    deserunt, commodi illo  molestias iste accusamus voluptatum modi est iusto dolor  architecto.
-                    Asperiores maiores quod qui.</p>
-    
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.  Ex quam ipsam blanditiis esse vel,
-                        deserunt, commodi illo  molestias iste accusamus voluptatum modi est iusto dolor  architecto.
-                        Asperiores maiores quod qui.</p>
-                        
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.  Ex quam ipsam blanditiis esse vel,
-                        deserunt, commodi illo  molestias iste accusamus voluptatum modi est iusto dolor  architecto.
-                        Asperiores maiores quod qui.</p>
-                    
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.  Ex quam ipsam blanditiis esse vel,
-                        deserunt, commodi illo  molestias iste accusamus voluptatum modi est iusto dolor  architecto.
-                        Asperiores maiores quod qui.</p>
-            </article>
-            
-            
-            <h2>Read More</h2>
-        </div>
-
-
-    </div>
-  
-<div class="threediv">
-<div>
-    <img src="img/location.png " alt="">
-    <h3>Great Location</h3>
-    <p>Lorem, ipsum dolor sit amet consectetur  <br> adipisicing elit. Perferendis similique,   </p>
-</div>
-<div class="middel">
-    <img src="img/fast-food (2).png" alt="">
-    <h3>Free Meals</h3>
-    <p>Lorem, ipsum dolor sit amet consectetur  <br> adipisicing elit. Perferendis similique,   </p>
-
-</div>
-<div>
-    <img src="img/dumbbell.png" alt="">
-    <h3> Fitness Room Location</h3>
-    <p>Lorem, ipsum dolor sit amet consectetur <br>  adipisicing elit. Perferendis similique, </p>
-</div>
-</div>
- 
-<div class="copy">
-    <p> Hotel BS &copy; ALL Right Reserved</p>
-</div>
-
+  <script src="JS/script.js"></script>
 </body>
 
 </html>

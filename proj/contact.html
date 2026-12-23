@@ -1,75 +1,248 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <!-- css main file -->
-    <link rel="stylesheet" href="css/style.css">
-    <!-- font awsame -->
-    <link rel="stylesheet" href="css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا | فندق HBS</title>
+  <meta name="description" content="تواصل مع فندق HBS للاستفسار أو حجز غرفتك بسهولة.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff9101'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='13' fill='%23000'%3EHBS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav>
-        <h1>HBS</h1>
-       <div class="link">
-        <ul>
-            <li><a href="index.html" target="_blank">Home</a></li>
-            <li><a href="about.html"  target="_blank">About</a></li>
-            <li class="now"><a href="contact.html" target="_blank">Contact</a></li>
-        </ul>
+  <a href="#main-content" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
 
-       </div>
-        
+  <header class="site-header">
+    <nav class="floating-nav" aria-label="التنقل الرئيسي">
+      <a href="index.html" class="nav-brand title-3" aria-label="الصفحة الرئيسية لفندق HBS">
+        <span class="nav-brand-mark" aria-hidden="true">HBS</span>
+        <span>فندق HBS</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link title-4">الرئيسية</a></li>
+        <li><a href="about.html" class="nav-link title-4">عن الفندق</a></li>
+        <li><a href="contact.html" class="nav-link title-4" aria-current="page">تواصل معنا</a></li>
+      </ul>
+
+      <a href="contact.html" class="btn btn-primary button-sm nav-cta" aria-current="page">احجز إقامتك</a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-panel"
+        aria-label="فتح قائمة التنقل">
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span class="menu-line menu-line-top"></span>
+          <span class="menu-line menu-line-mid"></span>
+          <span class="menu-line menu-line-bot"></span>
+        </span>
+      </button>
     </nav>
-    <div class="fream">
-        <form action="mailto:monmohoda@gmail.com">
+  </header>
 
-            <h1> <em> contact </em>Us</h1>
-            <p> please fill out from below to contact Us</p>
+  <div id="mobile-panel" class="mobile-panel" aria-hidden="true">
+    <ul class="mobile-panel-list">
+      <li class="mobile-panel-item">
+        <a href="index.html" class="mobile-panel-link title-1">
+          <span>الرئيسية</span>
+          <svg class="btn-icon" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+            <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </li>
+      <li class="mobile-panel-item">
+        <a href="about.html" class="mobile-panel-link title-1">
+          <span>عن الفندق</span>
+          <svg class="btn-icon" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+            <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </li>
+      <li class="mobile-panel-item">
+        <a href="contact.html" class="mobile-panel-link title-1" aria-current="page">
+          <span>تواصل معنا</span>
+          <svg class="btn-icon" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+            <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </li>
+      <li class="mobile-panel-item">
+        <a href="#contact-form" class="btn btn-primary button-md" style="width: 100%;">
+          <span>نموذج الحجز والاستفسار</span>
+        </a>
+      </li>
+    </ul>
+  </div>
 
-            <label for="la1"> Name</label><br>
-            <input type="text" name="tf1" id="tf1">
-            <br><br>
-            <label for="la1"> Email</label>
-            <br> <input type="text" name="tf2" id="tf2">
-            <br><br>
-            <label for="la1"> ID</label>
-            <br> <input type="number" name="tf3" id="tf3">
-            <br><br>
-            <label for="la1"> Room features</label>
-            <br> <input type="text" name="tf4" id="tf4">
-            <br><br>
-            <label for="la1"> Massege</label>
-            <br> <textarea name="ta1" id="ta1" cols="30" rows="10"></textarea>
-            <button class="btns">submit</button>
-        </form>
-    </div>
-     
-    <div class="servises">
-        <div>
-            <img src="img/location (2).png" alt="location">
-            <h4> location</h4>
-            <p> sq main bottom ma </p>
-        </div>
-        <div>
-            <img src="img/telephone (2).png" alt="telephone">
-            <h4> phone number </h4>
-            <a href="tel:0568826030">0568826030</a>
-        </div>
-        <div>
-            <img src="img/gmail.png" alt="mail">
-            <h4> email address </h4>
-            <a style="color: aliceblue; text-decoration: none;" href="mailto:monmohoda44@gmail.com">monmohoda44@gmail.com</a>
-        </div>
-    </div>
-    <div class="copy">
-        <p> Hotel BS &copy; ALL Right Reserved</p>
-    </div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb caption-1" aria-label="مسار التنقل">
+          <a href="index.html">الرئيسية</a>
+          <span aria-hidden="true">/</span>
+          <span class="accent-text">تواصل معنا</span>
+        </nav>
 
+        <h1 class="page-hero-title heading-2">تواصل معنا واحجز إقامتك</h1>
+        <p class="page-hero-subtitle body-2">
+          أرسل طلب الحجز أو استفسارك وسيتواصل معك فريق الاستقبال خلال دقائق لتأكيد الموعد وتفضيلات الغرفة.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="form-card">
+          <form id="contact-form" class="form-stack" action="mailto:monmohoda@gmail.com" method="post">
+            <div class="form-row">
+              <div class="field-group">
+                <label for="guest-name" class="body-4">الاسم الكامل</label>
+                <input type="text" id="guest-name" name="name" class="field-input" required
+                  placeholder="أدخل اسمك الكامل">
+              </div>
+
+              <div class="field-group">
+                <label for="guest-email" class="body-4">البريد الإلكتروني</label>
+                <input type="email" id="guest-email" name="email" class="field-input" required
+                  placeholder="name@example.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label for="guest-id" class="body-4">رقم الهوية أو الجواز</label>
+                <input type="text" id="guest-id" name="id_number" class="field-input" placeholder="اختياري">
+              </div>
+
+              <div class="field-group">
+                <label for="room-pref" class="body-4">تفضيلات الغرفة</label>
+                <input type="text" id="room-pref" name="room_features" class="field-input"
+                  placeholder="مثال: جناح هادئ، سرير مزدوج">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="guest-message" class="body-4">تفاصيل الطلب أو الرسالة</label>
+              <textarea id="guest-message" name="message" class="field-textarea"
+                placeholder="اكتب تواريخ الإقامة أو أي ملاحظات إضافية"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary button-md" style="align-self: flex-start;">
+              <span>إرسال الطلب</span>
+              <svg class="btn-icon btn-icon-arrow" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+                <path d="M216 128H40M112 56L40 128L112 200" stroke="currentColor" stroke-width="20"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <div class="info-stack">
+          <article class="card">
+            <div class="info-card-row">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 256 256" fill="none">
+                  <path
+                    d="M128 64a32 32 0 1032 32 32 32 0 00-32-32zm0 168s80-56 80-128a80 80 0 00-160 0c0 72 80 128 80 128z"
+                    stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="heading-6">الموقع</h2>
+                <p class="body-6">وسط المدينة، الشارع الرئيسي</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="info-card-row">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 256 256" fill="none">
+                  <path
+                    d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 00-15.17 1.4 8.12 8.12 0 00-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 001.32-15.06l-.05-.14L97.54 33.63a16 16 0 00-16.72-9.51A48 48 0 0040 72c0 88.22 71.78 160 160 160a48 48 0 0047.88-40.82 16 16 0 00-9.51-16.72z"
+                    stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="heading-6">رقم الهاتف المباشر</h2>
+                <a href="tel:0568826030" class="body-3 accent-text" dir="ltr">0568826030</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="info-card-row">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 256 256" fill="none">
+                  <path d="M224 56H32a8 8 0 00-8 8v128a8 8 0 008 8h192a8 8 0 008-8V64a8 8 0 00-8-8z"
+                    stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M224 64l-96 80L32 64" stroke="currentColor" stroke-width="18" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="heading-6">البريد الإلكتروني</h2>
+                <a href="mailto:monmohoda44@gmail.com" class="body-3 accent-text" dir="ltr">monmohoda44@gmail.com</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="info-card-row">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 256 256" fill="none">
+                  <circle cx="128" cy="128" r="96" stroke="currentColor" stroke-width="18" />
+                  <path d="M128 72v56l48 28" stroke="currentColor" stroke-width="18" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="heading-6">ساعات الاستقبال</h2>
+                <p class="body-6">خدمة العملاء وتسجيل الوصول متاحة 24 ساعة يومياً</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-brand title-3" style="padding-inline-start: 0;">
+            <span class="nav-brand-mark" aria-hidden="true">HBS</span>
+            <span>فندق HBS</span>
+          </a>
+          <p class="body-6">تجربة إقامة هادئة تجمع بين الراحة العصرية والضيافة الشخصية في قلب المدينة.</p>
+        </div>
+
+        <nav class="footer-links caption-1" aria-label="روابط التذييل">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">عن الفندق</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="tel:0568826030" dir="ltr">0568826030</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom caption-5">
+        <span>فندق HBS &copy; جميع الحقوق محفوظة</span>
+        <a href="#main-content">العودة إلى الأعلى</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="JS/script.js"></script>
 </body>
 
 </html>
